@@ -41,3 +41,28 @@ Validate every HTML file using:
 https://validator.w3.org/nu/
 
 Manual keyboard testing and browser validation must be completed before confirming WCAG conformance.
+
+# Semantic Accessible Dashboard
+
+## Project Overview
+An accessible enterprise dashboard built using HTML5, CSS3 and JavaScript.
+
+## Features
+- Semantic HTML5 structure
+- Accessible navigation
+- Keyboard-friendly controls
+- Accessibility settings
+- Responsive design
+- Theme selection
+- Font size preferences
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+## Accessibility Standards
+Designed with WCAG 2.1 accessibility principles.
+
+## Developer
+Gopala Krishnan N
