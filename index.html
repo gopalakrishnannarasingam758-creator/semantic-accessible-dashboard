@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessible Enterprise Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="header">
+    <h1>Enterprise Dashboard</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="reports.html">Reports</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Menu</h2>
+      <nav aria-label="Sidebar navigation">
+        <a href="index.html">Dashboard</a>
+        <a href="reports.html">Reports</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+
+    <main id="main">
+      <section aria-labelledby="welcome">
+        <h2 id="welcome">Welcome to Dashboard</h2>
+        <p>Manage your enterprise activities in one place.</p>
+      </section>
+
+      <section class="cards" aria-label="Dashboard statistics">
+        <article class="card">
+          <h3>Total Projects</h3>
+          <p>25</p>
+        </article>
+        <article class="card">
+          <h3>Active Users</h3>
+          <p>150</p>
+        </article>
+        <article class="card">
+          <h3>Pending Tasks</h3>
+          <p>12</p>
+        </article>
+      </section>
+
+      <section class="panel" aria-labelledby="activity">
+        <h2 id="activity">Recent Activities</h2>
+        <table>
+          <caption>Recent project activities</caption>
+          <thead>
+            <tr>
+              <th scope="col">Project</th>
+              <th scope="col">Status</th>
+              <th scope="col">Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Website Design</th>
+              <td>Completed</td>
+              <td>December 5</td>
+            </tr>
+            <tr>
+              <th scope="row">Dashboard Development</th>
+              <td>In Progress</td>
+              <td>December 8</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="panel" aria-labelledby="form-title">
+        <h2 id="form-title">Contact Form</h2>
+        <form id="contact-form">
+          <div>
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" required minlength="2">
+          </div>
+          <div>
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <fieldset>
+            <legend>Choose your department</legend>
+            <label><input type="radio" name="department" value="IT" required> IT</label>
+            <label><input type="radio" name="department" value="HR"> HR</label>
+          </fieldset>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required minlength="10"></textarea>
+          </div>
+          <button type="submit">Submit</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Modal Dialog</h2>
+        <button type="button" id="open-modal">Open Dialog</button>
+        <dialog id="my-dialog" aria-labelledby="dialog-title">
+          <h2 id="dialog-title">Welcome</h2>
+          <p>This is an accessible modal dialog.</p>
+          <button type="button" id="close-modal">Close</button>
+        </dialog>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>© 2026 Enterprise Dashboard. All rights reserved.</p>
+  </footer>
+</body>
+</html>
