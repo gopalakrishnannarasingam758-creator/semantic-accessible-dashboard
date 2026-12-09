@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Accessible Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Dashboard Settings</h1>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="settings.html" aria-current="page">Settings</a>
+    </nav>
+</header>
+
+<main>
+    <section aria-labelledby="settings-heading">
+        <h2 id="settings-heading">Accessibility Settings</h2>
+
+        <form>
+            <fieldset>
+                <legend>Display Preferences</legend>
+
+                <label for="theme">Choose Theme</label>
+                <select id="theme" name="theme">
+                    <option value="light">Light</option>
+                    <option value="dark">Dark</option>
+                </select>
+
+                <br><br>
+
+                <label for="font-size">Font Size</label>
+                <select id="font-size" name="font-size">
+                    <option value="normal">Normal</option>
+                    <option value="large">Large</option>
+                    <option value="larger">Extra Large</option>
+                </select>
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Save Settings</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>Accessible Dashboard - WCAG 2.1</p>
+</footer>
+
+</body>
+</html>
