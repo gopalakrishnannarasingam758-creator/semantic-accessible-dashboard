@@ -1,0 +1,159 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f5f9;
+  color: #172033;
+  line-height: 1.6;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #e69b00;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 10px;
+  background: white;
+  padding: 10px;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+.header {
+  background: #172b4d;
+  color: white;
+  padding: 20px;
+}
+
+.header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.header a {
+  color: white;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  min-height: 75vh;
+}
+
+.sidebar {
+  background: white;
+  padding: 20px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+main {
+  padding: 25px;
+  min-width: 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.card,
+.panel {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #ccd3df;
+  padding: 12px;
+  text-align: left;
+}
+
+form {
+  display: grid;
+  gap: 15px;
+  max-width: 600px;
+}
+
+input,
+textarea,
+select {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+fieldset input {
+  display: inline;
+  width: auto;
+}
+
+button {
+  padding: 10px 18px;
+  background: #174ea6;
+  color: white;
+  border: 0;
+  cursor: pointer;
+}
+
+dialog {
+  border: 1px solid #777;
+  border-radius: 8px;
+  padding: 25px;
+  max-width: 90%;
+}
+
+dialog::backdrop {
+  background: #0008;
+}
+
+footer {
+  background: #172b4d;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+@media (max-width: 700px) {
+  .layout,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 15px;
+  }
+}
