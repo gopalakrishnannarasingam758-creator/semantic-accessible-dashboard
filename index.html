@@ -9,6 +9,7 @@
   <script type="module" src="app.js"></script>
 </head>
 <body>
+
   <header>
     <h1>Dynamic Enterprise Dashboard</h1>
     <p>Live API Data Dashboard</p>
@@ -16,32 +17,31 @@
 
   <main>
     <label for="search">Search Posts</label>
-    
-<div class="filters">
-  <button data-category="all">All Posts</button>
-  <button data-category="1">User 1</button>
-  <button data-category="2">User 2</button>
-  <button data-category="3">User 3</button>
-</div>
-
-<label for="sort">Sort Posts:</label>
-<select id="sort">
-  <option value="default">Default</option>
-  <option value="az">A - Z</option>
-  <option value="za">Z - A</option>
-</select>
-    
     <input
       type="search"
       id="search"
       placeholder="Search posts..."
     >
 
+    <div class="filters">
+      <button data-category="all">All Posts</button>
+      <button data-category="1">User 1</button>
+      <button data-category="2">User 2</button>
+      <button data-category="3">User 3</button>
+    </div>
+
+    <label for="sort">Sort Posts:</label>
+    <select id="sort">
+      <option value="default">Default</option>
+      <option value="az">A - Z</option>
+      <option value="za">Z - A</option>
+    </select>
+
     <p id="loading" role="status"></p>
     <p id="error" role="alert"></p>
 
-    <section id="posts" aria-label="API Posts">
-    </section>
+    <section id="posts" aria-label="API Posts"></section>
   </main>
+
 </body>
 </html>
