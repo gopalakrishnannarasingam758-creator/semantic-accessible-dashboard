@@ -1,121 +1,55 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Accessible Enterprise Dashboard</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <meta name="color-scheme" content="light dark">
+  <title>Responsive Enterprise Dashboard</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-
-  <header class="header">
-    <h1>Enterprise Dashboard</h1>
-    <nav aria-label="Main navigation">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="reports.html">Reports</a>
-      <a href="settings.html">Settings</a>
-    </nav>
-  </header>
-
-  <div class="layout">
-    <aside class="sidebar">
-      <h2>Menu</h2>
-      <nav aria-label="Sidebar navigation">
-        <a href="index.html">Dashboard</a>
-        <a href="reports.html">Reports</a>
-        <a href="settings.html">Settings</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Nexus dashboard home"><span class="brand-mark">N</span><span>Nexus<span class="brand-sub">WORKSPACE</span></span></a>
+      <nav class="nav-list">
+        <a class="nav-link active" href="#"><span>▦</span> Overview</a>
+        <a class="nav-link" href="#"><span>▤</span> Projects</a>
+        <a class="nav-link" href="#"><span>◷</span> Activity</a>
+        <a class="nav-link" href="#"><span>⚙</span> Settings</a>
       </nav>
+      <div class="sidebar-bottom"><div class="avatar">GK</div><div><strong>Gopalakrishnan</strong><small>Workspace member</small></div></div>
     </aside>
 
-    <main id="main">
-      <section aria-labelledby="welcome">
-        <h2 id="welcome">Welcome to Dashboard</h2>
-        <p>Manage your enterprise activities in one place.</p>
+    <main class="main-content">
+      <header class="topbar">
+        <div><p class="eyebrow">WORKSPACE / OVERVIEW</p><h1>Good afternoon, Gopalakrishnan</h1><p class="muted">Here’s what’s happening with your projects today.</p></div>
+        <button class="theme-button" type="button" aria-label="Theme preview">◐ <span>Appearance</span></button>
+      </header>
+
+      <section class="stats-grid" aria-label="Workspace summary">
+        <article class="stat-card"><div class="stat-top"><span>Total projects</span><span class="stat-icon violet">▦</span></div><strong>24</strong><small class="positive">↑ 12% <span class="muted">from last month</span></small></article>
+        <article class="stat-card"><div class="stat-top"><span>Active users</span><span class="stat-icon blue">♙</span></div><strong>1,284</strong><small class="positive">↑ 8.4% <span class="muted">from last month</span></small></article>
+        <article class="stat-card"><div class="stat-top"><span>Tasks completed</span><span class="stat-icon green">✓</span></div><strong>86%</strong><small class="positive">↑ 5.2% <span class="muted">from last month</span></small></article>
+        <article class="stat-card"><div class="stat-top"><span>Pending reviews</span><span class="stat-icon orange">◷</span></div><strong>08</strong><small class="muted">Needs your attention</small></article>
       </section>
 
-      <section class="cards" aria-label="Dashboard statistics">
-        <article class="card">
-          <h3>Total Projects</h3>
-          <p>25</p>
-        </article>
-        <article class="card">
-          <h3>Active Users</h3>
-          <p>150</p>
-        </article>
-        <article class="card">
-          <h3>Pending Tasks</h3>
-          <p>12</p>
-        </article>
-      </section>
-
-      <section class="panel" aria-labelledby="activity">
-        <h2 id="activity">Recent Activities</h2>
-        <table>
-          <caption>Recent project activities</caption>
-          <thead>
-            <tr>
-              <th scope="col">Project</th>
-              <th scope="col">Status</th>
-              <th scope="col">Date</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Website Design</th>
-              <td>Completed</td>
-              <td>December 5</td>
-            </tr>
-            <tr>
-              <th scope="row">Dashboard Development</th>
-              <td>In Progress</td>
-              <td>December 8</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
-
-      <section class="panel" aria-labelledby="form-title">
-        <h2 id="form-title">Contact Form</h2>
-        <form id="contact-form">
-          <div>
-            <label for="name">Full Name</label>
-            <input id="name" name="name" type="text" required minlength="2">
+      <section class="content-grid">
+        <article class="panel projects-panel">
+          <div class="panel-heading"><div><h2>Recent projects</h2><p class="muted">Track progress across your workspace.</p></div><a href="#">View all →</a></div>
+          <div class="project-list">
+            <div class="project-row"><div class="project-symbol purple">UI</div><div class="project-info"><strong>Website redesign</strong><small>Design team · Updated today</small></div><span class="status in-progress">In progress</span><div class="progress"><i style="width:72%"></i></div><b>72%</b></div>
+            <div class="project-row"><div class="project-symbol cyan">AP</div><div class="project-info"><strong>Analytics platform</strong><small>Product team · Updated yesterday</small></div><span class="status review">In review</span><div class="progress"><i style="width:90%"></i></div><b>90%</b></div>
+            <div class="project-row"><div class="project-symbol amber">MB</div><div class="project-info"><strong>Mobile experience</strong><small>Engineering · Updated Dec 8</small></div><span class="status completed">Completed</span><div class="progress"><i style="width:100%"></i></div><b>100%</b></div>
           </div>
-          <div>
-            <label for="email">Email Address</label>
-            <input id="email" name="email" type="email" required>
-          </div>
-          <fieldset>
-            <legend>Choose your department</legend>
-            <label><input type="radio" name="department" value="IT" required> IT</label>
-            <label><input type="radio" name="department" value="HR"> HR</label>
-          </fieldset>
-          <div>
-            <label for="message">Message</label>
-            <textarea id="message" name="message" required minlength="10"></textarea>
-          </div>
-          <button type="submit">Submit</button>
-          <p id="form-status" role="status" aria-live="polite"></p>
-        </form>
+        </article>
+        <article class="panel activity-panel"><div class="panel-heading"><div><h2>Recent activity</h2><p class="muted">Latest team updates.</p></div><a href="#">•••</a></div>
+          <div class="activity-item"><span class="activity-dot violet-dot"></span><div><strong>Design review completed</strong><p class="muted">Maya shared feedback on Website redesign.</p><small>12 minutes ago</small></div></div>
+          <div class="activity-item"><span class="activity-dot blue-dot"></span><div><strong>New task assigned</strong><p class="muted">You were assigned “Mobile navigation”.</p><small>1 hour ago</small></div></div>
+          <div class="activity-item"><span class="activity-dot green-dot"></span><div><strong>Milestone achieved</strong><p class="muted">Analytics platform reached 90%.</p><small>Yesterday</small></div></div>
+        </article>
       </section>
-
-      <section class="panel">
-        <h2>Modal Dialog</h2>
-        <button type="button" id="open-modal">Open Dialog</button>
-        <dialog id="my-dialog" aria-labelledby="dialog-title">
-          <h2 id="dialog-title">Welcome</h2>
-          <p>This is an accessible modal dialog.</p>
-          <button type="button" id="close-modal">Close</button>
-        </dialog>
-      </section>
+      <footer>© 2026 Nexus Workspace <span>Built with mobile-first CSS architecture</span></footer>
     </main>
   </div>
-
-  <footer>
-    <p>© 2026 Enterprise Dashboard. All rights reserved.</p>
-  </footer>
 </body>
 </html>

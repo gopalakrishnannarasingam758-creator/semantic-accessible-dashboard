@@ -1,68 +1,26 @@
+# Responsive Enterprise Dashboard
 
-# Semantic HTML5 & Accessible Component Architecture
-
-## Project Overview
-This project builds an accessible enterprise dashboard using semantic HTML5, CSS, and JavaScript.
+A mobile-first dashboard demo built with semantic HTML and modern CSS architecture.
 
 ## Features
-- Semantic HTML5 structure
-- Accessible navigation
-- Dashboard summary cards
-- Accessible data tables
-- Labelled form controls
-- Native modal dialog
-- Responsive layout
-- Keyboard focus indicators
+- CSS custom properties for brand colors, typography, spacing, radii, surfaces, and shadows.
+- Mobile-first layout with breakpoints at 320px, 768px, 1024px, and 1440px.
+- CSS Grid and Flexbox layouts for navigation, KPI cards, project rows, and activity feed.
+- Light/dark color variables using `prefers-color-scheme`.
+- Glassmorphism surfaces, subtle shadows, and hover transitions.
+- Horizontal overflow prevention for narrow screens.
 
-## Technologies
-- HTML5
-- CSS3
-- JavaScript
+## Files
+- `index.html` — responsive dashboard demo.
+- `style.css` — design tokens and responsive architecture.
+- `screenshots/` — add screenshots captured at 320px, 768px, 1024px, and 1440px viewport widths.
 
-## Folder Structure
-- index.html
-- reports.html
-- settings.html
-- styles.css
-- script.js
-- README.md
-- accessibility-audit.md
-- components.md
+## Run
+Open `index.html` in a browser. No build tools or dependencies are required.
 
-## Setup
-Download or clone the repository.
-Open index.html in a modern web browser.
-
-## Accessibility
-The project includes skip navigation, semantic landmarks, explicit labels, table captions, scoped headers, and native form validation.
-
-## Validation
-Validate every HTML file using:
-https://validator.w3.org/nu/
-
-Manual keyboard testing and browser validation must be completed before confirming WCAG conformance.
-
-# Semantic Accessible Dashboard
-
-## Project Overview
-An accessible enterprise dashboard built using HTML5, CSS3 and JavaScript.
-
-## Features
-- Semantic HTML5 structure
-- Accessible navigation
-- Keyboard-friendly controls
-- Accessibility settings
-- Responsive design
-- Theme selection
-- Font size preferences
-
-## Technologies Used
-- HTML5
-- CSS3
-- JavaScript
-
-## Accessibility Standards
-Designed with WCAG 2.1 accessibility principles.
-
-## Developer
-Gopala Krishnan N
+## Responsive test checklist
+- [ ] 320px mobile: no horizontal scrollbar.
+- [ ] 768px tablet: sidebar and two-column KPI grid.
+- [ ] 1024px laptop: four KPI cards and split content panels.
+- [ ] 1440px desktop: wider spacing and balanced dashboard grid.
+- [ ] Check light and dark system appearance.
