@@ -1,30 +1,23 @@
 
-const dialog = document.getElementById("my-dialog");
-const openButton = document.getElementById("open-modal");
-const closeButton = document.getElementById("close-modal");
+const themeButton = document.querySelector(".theme-button");
 
-openButton.addEventListener("click", () => {
-  dialog.showModal();
+themeButton.addEventListener("click", () => {
+  document.body.classList.toggle("dark-mode");
+
+  themeButton.innerHTML =
+    document.body.classList.contains("dark-mode")
+      ? "☀️ Light Mode"
+      : "◐ Appearance";
 });
 
-closeButton.addEventListener("click", () => {
-  dialog.close();
-});
+const navLinks = document.querySelectorAll(".nav-link");
 
-dialog.addEventListener("close", () => {
-  openButton.focus();
-});
+navLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    navLinks.forEach((item) =>
+      item.classList.remove("active")
+    );
 
-const form = document.getElementById("contact-form");
-const status = document.getElementById("form-status");
-
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
-
-  if (!form.reportValidity()) return;
-
-  status.textContent =
-    "Form submitted successfully in this demonstration.";
-
-  form.reset();
+    link.classList.add("active");
+  });
 });
