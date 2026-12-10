@@ -344,3 +344,54 @@ footer {
     flex-direction: column;
   }
 }
+/* Dashboard improvements */
+
+.project-info {
+  min-width: 0;
+}
+
+.project-row {
+  min-width: 0;
+}
+
+.project-row .status {
+  justify-self: end;
+}
+
+.activity-item {
+  display: block;
+}
+
+.activity-item strong {
+  display: block;
+}
+
+.theme-button {
+  cursor: pointer;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.theme-button:hover {
+  background: #efedff;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #635bdb;
+  outline-offset: 3px;
+}
+
+/* Mobile improvements */
+
+@media (max-width: 600px) {
+  .project-row .status {
+    justify-self: start;
+    white-space: normal;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+}
+
