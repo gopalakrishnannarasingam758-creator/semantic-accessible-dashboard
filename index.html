@@ -4,145 +4,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
-  <title>Responsive Enterprise Dashboard</title>
-
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <title>Dynamic Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
 </head>
 <body>
+  <header>
+    <h1>Dynamic Enterprise Dashboard</h1>
+    <p>Live API Data Dashboard</p>
+  </header>
 
-  <div class="app-shell">
-    <aside class="sidebar" aria-label="Main navigation">
-      <a class="brand" href="#">
-        <span class="brand-mark">N</span>
-        <span>Nexus<span class="brand-sub">WORKSPACE</span></span>
-      </a>
+  <main>
+    <label for="search">Search Posts</label>
+    <input
+      type="search"
+      id="search"
+      placeholder="Search posts..."
+    >
 
-      <nav class="nav-list">
-        <a class="nav-link active" href="#">▦ Overview</a>
-        <a class="nav-link" href="#">▤ Projects</a>
-        <a class="nav-link" href="#">◷ Activity</a>
-        <a class="nav-link" href="#">⚙ Settings</a>
-      </nav>
+    <p id="loading" role="status"></p>
+    <p id="error" role="alert"></p>
 
-      <div class="sidebar-bottom">
-        <div class="avatar">GK</div>
-        <div>
-          <strong>Gopalakrishnan</strong>
-          <small>Workspace member</small>
-        </div>
-      </div>
-    </aside>
-
-    <main class="main-content">
-      <header class="topbar">
-        <div>
-          <p class="eyebrow">WORKSPACE / OVERVIEW</p>
-          <h1>Good afternoon, Gopalakrishnan</h1>
-          <p class="muted">Here's what's happening with your projects today.</p>
-        </div>
-        <button class="theme-button" type="button">◐ Appearance</button>
-      </header>
-
-      <section class="stats-grid" aria-label="Workspace summary">
-        <article class="stat-card">
-          <div class="stat-top"><span>Total projects</span><span>▦</span></div>
-          <strong>24</strong>
-          <small class="positive">↑ 12% from last month</small>
-        </article>
-
-        <article class="stat-card">
-          <div class="stat-top"><span>Active users</span><span>♙</span></div>
-          <strong>1,284</strong>
-          <small class="positive">↑ 8.4% from last month</small>
-        </article>
-
-        <article class="stat-card">
-          <div class="stat-top"><span>Tasks completed</span><span>✓</span></div>
-          <strong>86%</strong>
-          <small class="positive">↑ 5.2% from last month</small>
-        </article>
-
-        <article class="stat-card">
-          <div class="stat-top"><span>Pending reviews</span><span>◷</span></div>
-          <strong>08</strong>
-          <small class="muted">Needs your attention</small>
-        </article>
-      </section>
-
-      <section class="content-grid">
-        <article class="panel">
-          <div class="panel-heading">
-            <div>
-              <h2>Recent projects</h2>
-              <p class="muted">Track progress across your workspace.</p>
-            </div>
-            <a href="#">View all →</a>
-          </div>
-
-          <div class="project-row">
-            <div class="project-symbol purple">UI</div>
-            <div class="project-info">
-              <strong>Website redesign</strong>
-              <small>Design team · Updated today</small>
-            </div>
-            <span class="status">In progress · 72%</span>
-          </div>
-
-          <div class="project-row">
-            <div class="project-symbol cyan">AP</div>
-            <div class="project-info">
-              <strong>Analytics platform</strong>
-              <small>Product team · Updated yesterday</small>
-            </div>
-            <span class="status">In review · 90%</span>
-          </div>
-
-          <div class="project-row">
-            <div class="project-symbol amber">MB</div>
-            <div class="project-info">
-              <strong>Mobile experience</strong>
-              <small>Engineering · Updated Dec 8</small>
-            </div>
-            <span class="status">Completed · 100%</span>
-          </div>
-        </article>
-
-        <article class="panel">
-          <div class="panel-heading">
-            <div>
-              <h2>Recent activity</h2>
-              <p class="muted">Latest team updates.</p>
-            </div>
-          </div>
-
-          <div class="activity-item">
-            <strong>Design review completed</strong>
-            <p class="muted">Maya shared feedback on Website redesign.</p>
-            <small>12 minutes ago</small>
-          </div>
-
-          <div class="activity-item">
-            <strong>New task assigned</strong>
-            <p class="muted">You were assigned Mobile navigation.</p>
-            <small>1 hour ago</small>
-          </div>
-
-          <div class="activity-item">
-            <strong>Milestone achieved</strong>
-            <p class="muted">Analytics platform reached 90%.</p>
-            <small>Yesterday</small>
-          </div>
-        </article>
-      </section>
-
-      <footer>
-        © 2026 Nexus Workspace
-        <span>Built with mobile-first CSS architecture</span>
-      </footer>
-    </main>
-  </div>
-
+    <section id="posts" aria-label="API Posts">
+    </section>
+  </main>
 </body>
 </html>
