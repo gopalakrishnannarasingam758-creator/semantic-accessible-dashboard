@@ -395,3 +395,28 @@ a:focus-visible {
   }
 }
 
+/* Dark Mode */
+
+body.dark-mode {
+  --background: #171827;
+  --surface: #23253a;
+  --text: #f5f5ff;
+  --muted: #b0b3c7;
+  --border: #393b52;
+}
+
+body.dark-mode .sidebar {
+  background: #23253a;
+}
+
+body.dark-mode .theme-button {
+  background: #23253a;
+  color: white;
+  border-color: #393b52;
+}
+
+body.dark-mode .nav-link.active {
+  background: #39345f;
+  color: #c5bfff;
+}
+
